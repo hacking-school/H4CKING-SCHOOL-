@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H4CKING SCHOOL | Escola de Tecnologia</title>
+<meta name="description" content="H4CKING SCHOOL - Educação em tecnologia, programação e segurança digital.">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background: #061329;
+    color: white;
+}
+header {
+    background: #091d3b;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #214d82;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #4b9cff;
+}
+.logo span { color: #e97882; }
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover { color: #e97882; }
+.hero {
+    min-height: 490px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at top right, #164b86, transparent 55%), #061329;
+}
+.tag {
+    color: #ff8992;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+h1 {
+    font-size: clamp(38px, 7vw, 66px);
+    margin: 22px 0;
+}
+h1 span { color: #4b9cff; }
+.hero p {
+    max-width: 650px;
+    color: #c1d0e5;
+    line-height: 1.8;
+}
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    background: #287ce0;
+    padding: 15px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+.btn:hover { background: #e97882; }
+section { padding: 75px 8%; }
+.section-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.section-title span { color: #4b9cff; }
+.subtitle {
+    color: #aebed4;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #0d2444;
+    border: 1px solid #214574;
+    padding: 27px;
+    border-radius: 13px;
+}
+.card h3 {
+    color: #67aaff;
+    margin-bottom: 13px;
+}
+.card p {
+    color: #c0cce0;
+    line-height: 1.7;
+    font-size: 14px;
+}
+.dark { background: #091a32; }
+.highlight {
+    color: #f18b94;
+    font-weight: bold;
+}
+ul {
+    padding-left: 20px;
+    color: #c0cce0;
+    line-height: 2;
+}
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.schedule td, .schedule th {
+    padding: 15px;
+    border: 1px solid #25466d;
+    text-align: left;
+}
+.schedule th {
+    background: #17477e;
+}
+.schedule td { color: #d2dfef; }
+.contact {
+    background: linear-gradient(120deg, #102f59, #091a32);
+    text-align: center;
+}
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #92a8c5;
+    background: #040d1b;
+    font-size: 13px;
+}
+@media(max-width:600px) {
+    header { justify-content: center; }
+    nav { justify-content: center; }
+    section { padding: 55px 6%; }
+    .hero { padding: 75px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">H4CKING <span>SCHOOL</span></div>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#aulas">Aulas</a>
+        <a href="#regras">Regras</a>
+        <a href="#horarios">Horários</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<div class="hero" id="inicio">
+    <div class="tag">TECNOLOGIA • CONHECIMENTO • DISCIPLINA</div>
+    <h1>O FUTURO COMEÇA<br>NA <span>H4CKING SCHOOL.</span></h1>
+    <p>
+        Uma escola dedicada ao aprendizado tecnológico,
+        à programação e à segurança digital.
+        Aprenda, desenvolva suas habilidades e utilize
+        seu conhecimento sempre de maneira ética e responsável.
+    </p>
+    <a href="#sobre" class="btn">CONHEÇA NOSSA ESCOLA</a>
+</div>
+
+<section id="sobre">
+    <h2 class="section-title">Sobre a <span>H4CKING SCHOOL</span></h2>
+    <p class="subtitle">
+        Nosso objetivo é transformar curiosidade em conhecimento,
+        desenvolvendo alunos preparados para compreender o universo
+        da tecnologia e da segurança digital.
+    </p>
+    <div class="cards">
+        <div class="card">
+            <h3>Nossa missão</h3>
+            <p>Ensinar tecnologia com responsabilidade, respeito e ética.</p>
+        </div>
+        <div class="card">
+            <h3>Nossa filosofia</h3>
+            <p>Conhecimento deve ser utilizado para construir, proteger e ajudar.</p>
+        </div>
+        <div class="card">
+            <h3>Nossa liderança</h3>
+            <p>Professor responsável: Vieira.</p>
+        </div>
+    </div>
+</section>
+
+<section class="dark" id="aulas">
+    <h2 class="section-title">Áreas de <span>Aprendizado</span></h2>
+    <p class="subtitle">Conheça alguns dos conteúdos educacionais da escola.</p>
+    <div class="cards">
+        <div class="card">
+            <h3>01. Hacking Ético</h3>
+            <p>Conceitos de segurança digital, autorização e proteção de sistemas.</p>
+        </div>
+        <div class="card">
+            <h3>02. Programação</h3>
+            <p>Introdução à lógica de programação e desenvolvimento de projetos.</p>
+        </div>
+        <div class="card">
+            <h3>03. Segurança Digital</h3>
+            <p>Senhas seguras, privacidade, prevenção de golpes e proteção de contas.</p>
+        </div>
+        <div class="card">
+            <h3>04. Redes</h3>
+            <p>Conhecimentos básicos sobre internet, redes e comunicação digital.</p>
+        </div>
+    </div>
+</section>
+
+<section id="regras">
+    <h2 class="section-title">Regulamento <span>Escolar</span></h2>
+    <p class="subtitle">Princípios fundamentais para todos os integrantes.</p>
+    <ul>
+        <li>O respeito deverá ser mútuo entre todos os alunos.</li>
+        <li>Todos deverão respeitar o professor e sua orientação.</li>
+        <li>O conhecimento deverá ser utilizado exclusivamente para fins éticos.</li>
+        <li>É proibido acessar contas ou sistemas sem autorização.</li>
+        <li>É proibido prejudicar, ameaçar ou constranger outros integrantes.</li>
+        <li>Todos deverão manter a disciplina durante as aulas.</li>
+        <li>A colaboração e a educação são fundamentais.</li>
+        <li>O descumprimento das regras poderá gerar medidas disciplinares.</li>
+    </ul>
+</section>
+
+<section class="dark" id="horarios">
+    <h2 class="section-title">Cronograma <span>Semanal</span></h2>
+    <p class="subtitle">Organização dos encontros e atividades da escola.</p>
+    <table class="schedule">
+        <tr><th>Dia</th><th>Atividade</th></tr>
+        <tr><td>Segunda-feira</td><td>Fundamentos tecnológicos</td></tr>
+        <tr><td>Terça-feira</td><td>Segurança digital</td></tr>
+        <tr><td>Quarta-feira</td><td>Programação</td></tr>
+        <tr><td>Quinta-feira</td><td>Redes e tecnologia</td></tr>
+        <tr><td>Sexta-feira</td><td>Revisão dos conteúdos</td></tr>
+        <tr><td>Sábado</td><td>Atividades práticas autorizadas</td></tr>
+        <tr><td>Domingo</td><td>Avaliação do conhecimento e desafios éticos supervisionados</td></tr>
+    </table>
+    <p class="subtitle" style="margin-top:20px">
+        Horário previsto: das 22h às 23h15, conforme a organização das aulas.
+    </p>
+</section>
+
+<section id="contato" class="contact">
+    <h2 class="section-title">Faça parte da <span>H4CKING SCHOOL</span></h2>
+    <p class="subtitle">
+        Tem interesse em conhecer nossa escola?
+        Entre em contato com a administração para obter informações
+        sobre inscrições e participação.
+    </p>
+    <a class="btn" href="mailto:CONTATO@EXEMPLO.COM">ENTRAR EM CONTATO</a>
+</section>
+
+<footer>
+    <p>© 2026 H4CKING SCHOOL — Todos os direitos reservados.</p>
+    <p style="margin-top:10px">Tecnologia com ética, respeito e responsabilidade.</p>
+</footer>
+
+</body>
+</html>
+
